@@ -27,8 +27,16 @@ Menlo Park, California
 ## EXPERIENCE
 
 ### Meta
+#### Engineering Manager, Applied AI
+- Worked to build a zero-to-one new org at Meta building synthetic data pipelines for Meta's frontier LLM models.
+- Leading a team of 20+ direct report engineers and researchers through various tracks, guiding the team to reliably improve training data and evaluation decisions.
+- Training data authored by my team was incorporated into training for three successive generations of Meta's frontier models (Muse Spark 1.2, 1.3 and Muse Wonder Full).
+- On Oct 14th 2026 Muse Wonder Full ranked #1 ok the Vals AI vibe-code-100 bench and #4 on Artificial Analysis Intelligence Index, a huge industry leap which I was in part responsible for in the org.
+- Set the quality bar and stay close to the hard calls for guiding the org towards training data in the Stats and ML subfield.
+- Build IC6 leads who can own work end to end in a zero-to-one org.
+
 #### Engineering Manager, Meta Account Access
-##### July 2025 - Present
+##### July 2025 - April 2026
 
 - Leading a large-scale legacy auth refactor unifying backend challenge flows across Facebook, Instagram, WhatsApp, Threads. Reduced new app authentication onboarding time from months to 1 week.
 - Lead a team of 10 engineers owning authentication and session management for all major Meta apps serving billions of DAUs
